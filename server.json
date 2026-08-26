@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "finance.maddog/mcp",
+  "description": "Price-action reads with measured accuracy: day-type odds, breakouts, public scoreboard",
+  "version": "4.7.0",
+  "websiteUrl": "https://maddog.finance",
+  "repository": {
+    "url": "https://github.com/maddogfinance/maddog-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.maddog.finance/mcp",
+      "headers": [
+        {
+          "description": "Optional API key (qd_...). Anonymous first look, the free-key tool and the scoreboard work without one.",
+          "isRequired": false,
+          "isSecret": true,
+          "name": "X-API-Key"
+        }
+      ]
+    }
+  ]
+}
