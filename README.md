@@ -1,5 +1,7 @@
 # MADDOG MCP Server
 
+[![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/maddogfinance/maddog-mcp)
+
 Price-action session reads for AI agents — **measured statistics, not opinions**.
 
 **Endpoint:** `https://api.maddog.finance/mcp` · stateless streamable HTTP · plain-JSON responses, no session to manage.
